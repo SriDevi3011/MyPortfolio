@@ -1,0 +1,192 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #111;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid #292039;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+}
+
+span {
+    color: #a855f7;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a855f7;
+}
+
+section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.home-content {
+    max-width: 550px;
+    text-align: left;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    color: #a855f7;
+    margin: 15px 0;
+}
+
+.home-content h3 {
+    margin: 12px 0;
+}
+
+.home-content p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #a855f7;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #7e22ce;
+}
+
+.profile img {
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #a855f7;
+    box-shadow: 0 0 25px #7925bb;
+}
+
+section h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+section p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.card {
+    background: #15101e;
+    padding: 25px;
+    margin: 20px auto;
+    border: 1px solid #7435a5;
+    border-radius: 15px;
+    max-width: 650px;
+}
+
+.card h3 {
+    color: #c084fc;
+    margin-bottom: 15px;
+}
+
+.skills-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills-list div {
+    background: #1d1429;
+    border: 1px solid #a855f7;
+    padding: 18px 30px;
+    border-radius: 10px;
+}
+
+.certificate-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.certificate-container img {
+    width: 250px;
+    max-width: 100%;
+    border: 2px solid #a855f7;
+    border-radius: 10px;
+}
+
+#contact p {
+    margin: 12px;
+}
+
+footer {
+    background: #15101e;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #a855f7;
+}
+
+@media (max-width: 700px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .home {
+        text-align: center;
+    }
+
+    .home-content {
+        text-align: center;
+    }
+
+    .home-content h1 {
+        font-size: 40px;
+    }
+}
